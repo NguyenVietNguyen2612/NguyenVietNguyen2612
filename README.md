@@ -21,19 +21,6 @@
 
 ---
 
-## Featured Repositories
-
-| Project | Focus | Highlights |
-| :--- | :--- | :--- |
-| [**ai_documents_assistant**](https://github.com/NguyenVietNguyen2612/ai_documents_assistant) | ML Systems / RAG / MLOps | Two-stage hybrid retrieval (Milvus + BM25 + RRF + BGE Reranker), BEIR SciFact ablation (`Hit@1`: 43% $\rightarrow$ 65%, `nDCG@5`: 0.489 $\rightarrow$ 0.752), `<50ms` semantic cache, Docker, K8s, GitHub Actions CI/CD, 32 tests |
-| [**Benchmark_Jev**](https://github.com/NguyenVietNguyen2612/Benchmark_Jev) | Reranking & Systems Benchmark | Fair BEIR SciFact benchmark comparing 4 Jev-like decision models vs. BM25, BGE-reranker-v2-m3, and Jina-reranker-v3 across `nDCG@10`, `MRR@10`, P50/P95 latency, and RAM footprint |
-| [**FasterVit_DenseCapacityBlock**](https://github.com/NguyenVietNguyen2612/FasterVit_DenseCapacityBlock) | Deep Learning / CV | Custom Dense Capacity Blocks improving FasterViT accuracy by `+1.66%` (`88.04%`) on TeaLeafBD with only `+0.5M` params; `89.41%` on CIFAR-10; Gradio deployment |
-| [**Pattern_Recognition**](https://github.com/NguyenVietNguyen2612/Pattern_Recognition) | Deepfake Detection / Research | Adaptive soft frequency masking on FreqNet — foundation for **ASM-FreqNet** (Accepted at ICEBA 2026) |
-| [**Vietnam-Hate-Speech-Recognition**](https://github.com/NguyenVietNguyen2612/Vietnam-Hate-Speech-Recognition) | Classical ML / NLP | Imbalanced 3-class Vietnamese text classification (VIHSD) benchmarking TF-IDF, FastText, and PhoBERT across Logistic Regression, Naive Bayes, MLP, and BiLSTM |
-| [**Depression_Prediction**](https://github.com/NguyenVietNguyen2612/Depression_Prediction) | Tabular ML / GBDT | CatBoost (`0.975 ROC-AUC`, `0.9325 Recall`) & LightGBM with class weighting, Bayesian optimization (TPE), stacking error analysis, and Streamlit deployment |
-
----
-
 ## Tech Stack
 
 **Languages**
