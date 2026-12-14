@@ -2,7 +2,7 @@
 
 # Hi, I'm Nguyen Viet Nguyen
 
-**Machine Learning & AI Systems Engineer | Computer Science (UIT, VNU-HCM — GPA 8.59/10.00)**
+**Machine Learning & AI Systems Engineer | Computer Science (UIT, VNU-HCM)**
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/nguyen.viet.nguyen.8680)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nguyennguyen.26122005@gmail.com)
